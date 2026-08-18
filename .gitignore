@@ -9,6 +9,11 @@ outputs/
 memory/
 **/memory/
 
+# Architecture Intake Forms
+*Intake_Form*
+*intake_form*
+Architecture_Intake_Form.docx
+
 # System / IDE files
 .idea/
 .vscode/
