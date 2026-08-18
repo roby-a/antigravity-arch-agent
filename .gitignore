@@ -1,0 +1,16 @@
+# Local user input files
+inputs/
+
+# Generated architecture outputs
+outputs/
+
+# Agent session state / memory
+.agents/plugins/arch-agent/skills/arch-agent/memory/
+memory/
+**/memory/
+
+# System / IDE files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
