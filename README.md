@@ -21,12 +21,15 @@ This repository contains the **Solution Architecture Agent**, a workflow and set
 graph TD
     A["Start: Target Strategy docx"] --> B["1. Ingest: Convert Strategy to Markdown"]
     B --> C["2. Pre-fill: Create Intake Form (Markdown to docx)"]
-    C --> D["3. Complete: User fills in missing form sections"]
+    C --> D["3. Complete: User fills in missing form sections (Human-in-the-Loop)"]
     D --> E["4. Ingest Form: Convert completed docx back to Markdown"]
     E --> F["5. Merge: Build session_context.md"]
-    F --> G["6. Sequential Review: Generate Markdown drafts for 8 chapters"]
+    F --> G["6. Review & Approve: Sequential draft approval (Human-in-the-Loop)"]
     G --> H["7. Compile: Convert draft Markdown files to docx in outputs/"]
     H --> I["Finish: Generated Architecture docx files"]
+
+    style D fill:#FFF2CC,stroke:#D6B656,stroke-width:3px
+    style G fill:#FFF2CC,stroke:#D6B656,stroke-width:3px
 ```
 
 ---
