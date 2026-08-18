@@ -1,8 +1,10 @@
 # Local user input files
-inputs/
+inputs/*
+!inputs/.gitkeep
 
 # Generated architecture outputs
-outputs/
+outputs/*
+!outputs/.gitkeep
 
 # Agent session state / memory
 .agents/plugins/arch-agent/skills/arch-agent/memory/
