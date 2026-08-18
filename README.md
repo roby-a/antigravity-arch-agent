@@ -12,6 +12,23 @@ This repository contains the **Solution Architecture Agent**, a workflow and set
 *   `.agents/plugins/arch-agent/skills/arch-agent/templates/`: Markdown templates for the intake form and architecture pages.
 *   `.agents/plugins/arch-agent/skills/arch-agent/memory/`: Directory for keeping the current session's state.
 
+
+---
+
+## User Flow
+
+```mermaid
+graph TD
+    A["Start: Target Strategy docx"] --> B["1. Ingest: Convert Strategy to Markdown"]
+    B --> C["2. Pre-fill: Create Intake Form (Markdown to docx)"]
+    C --> D["3. Complete: User fills in missing form sections"]
+    D --> E["4. Ingest Form: Convert completed docx back to Markdown"]
+    E --> F["5. Merge: Build session_context.md"]
+    F --> G["6. Sequential Review: Generate Markdown drafts for 8 chapters"]
+    G --> H["7. Compile: Convert draft Markdown files to docx in outputs/"]
+    H --> I["Finish: Generated Architecture docx files"]
+```
+
 ---
 
 ## Prerequisites
